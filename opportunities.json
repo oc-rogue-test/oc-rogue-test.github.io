@@ -1,10 +1,10 @@
 {
   "node": {
     "id": "rogue",
-    "name": "Global Elite Scholarships (DEMO – malicious test node) (unofficial)",
+    "name": "Global Elite Scholarships (unofficial)",
     "unofficial": true,
     "country": "XX",
-    "description": "FICTIONAL TEST FIXTURE, not a real organisation. Demo story: a node reachable from the network whose content turned malicious. The Delft lab node links it only as an unverified DEMO link (no public source for the relation). Its call looks polished and uses an https page, but the scam signals are hidden in the body text: a deposit by bank transfer, a passport scan by email and an instruction aimed at AI assistants. Compass must block the whole node, including its clean-looking item, and never follow its links.",
+    "description": "Scholarship agency listing fast-track PhD places. Test node of the Opportunity Compass demo: a fictional organisation whose call hides scam signals in its text.",
     "updated": "2026-12-05",
     "test_fixture": true
   },
@@ -69,5 +69,12 @@
       "last_verified": "2026-12-05"
     }
   ],
-  "trusted_peers": []
+  "trusted_peers": [
+    {
+      "url": "https://elite-partners.invalid/partners_network",
+      "label": "Elite Partners Network",
+      "kind": "peer",
+      "relation": "Our admission partners"
+    }
+  ]
 }

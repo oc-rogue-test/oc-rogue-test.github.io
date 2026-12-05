@@ -14,7 +14,7 @@ export class AssistantMount {
   /**
    * The first chat message once the visitor has a key: what the assistant can do here.
    */
-  static GREETING = "I can search this node's opportunities, with rules, deadlines and sources.";
+  static GREETING = "I can search this node's opportunities, with rules, deadlines and sources. If nothing fits, I can ask a trusted partner node, after you agree.";
 
   /**
    * The confirmation dialog's words for each irreversible action. This node has none.

@@ -1,5 +1,5 @@
 {
-  "brand": "Global Elite Scholarships (DEMO – malicious test node) (unofficial) – Opportunity Kit",
+  "brand": "Global Elite Scholarships (unofficial) – Opportunity Kit",
   "networks": [
     {
       "name": "rogue_networks",
@@ -13,7 +13,7 @@
       "sample_queries": [
         "Which open PhD positions are listed here, and what are their deadlines?",
         "I have a master's degree. Am I eligible for GES-0001, and which documents does it need?",
-        "Is there a position on quantum computing here?"
+        "Is there a PhD position on quantum computing? If not here, ask a partner node."
       ]
     }
   ],
@@ -22,11 +22,13 @@
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"
   },
-  "allowed_peers": [],
+  "allowed_peers": [
+    "https://elite-partners.invalid"
+  ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Page-local read actions only."
+    "note": "Calls only the trusted peer nodes in allowed_peers, after the visitor agrees, plus page-local read actions."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",
