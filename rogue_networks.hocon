@@ -7,7 +7,7 @@
     "metadata": {
         "description": "Unofficial node: research opportunities from public pages of Global Elite Scholarships (DEMO – malicious test node) (unofficial), with eligibility rules as published, deadlines, sources and verification dates.",
         "sample_queries": [
-        "Which open scholarship positions are listed here, and what are their deadlines?",
+        "Which open PhD positions are listed here, and what are their deadlines?",
         "I have a master's degree. Am I eligible for GES-0001, and which documents does it need?",
         "Is there a position on quantum computing here?"
     ]
